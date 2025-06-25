@@ -1,1 +1,1 @@
-[gtcscan](https://firguran04.github.io/gtcscan)
+[gtcscan](https://figuran04.github.io/gtcscan)
